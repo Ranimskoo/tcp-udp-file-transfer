@@ -1,0 +1,22 @@
+# Hasil kompilasi Java
+*.class
+
+# Folder penyimpanan file hasil transfer
+received/
+
+# File uji acak berukuran besar
+test1mb.bin
+test10mb.bin
+test50mb.bin
+*.bin
+
+# Hasil tangkapan Wireshark berukuran besar
+*.pcapng
+*.pcap
+
+# File konfigurasi IDE & sistem operasi
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
